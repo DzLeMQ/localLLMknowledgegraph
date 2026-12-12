@@ -24,7 +24,7 @@ An automated pipeline that extracts structured entities and complex relationship
 ## 📋 Prerequisites
 * **Python:** v3.14 or higher
 * **Editor:** VS Code with the **Jupyter Notebook** extension
-* **Hardware:** Dedicated GPU with **12GB+ VRAM** recommended
+* **Hardware:** Dedicated GPU with **6GB+ VRAM** recommended
 
 ## 🚀 Step-by-Step Installation
 
